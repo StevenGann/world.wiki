@@ -1,0 +1,1 @@
+This wiki documents a unnamed fictional world created by Steven Gann for storytelling purposes. Outside of this page, all content is written from an in-universe perspective unless otherwise specified. 
