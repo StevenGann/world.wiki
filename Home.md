@@ -9,3 +9,5 @@ This wiki documents a unnamed fictional world created by Steven Gann for storyte
 ## Eras
 * [Tou Era](https://github.com/StevenGann/world/wiki/The-Tou-Era)
 
+## Primary Sources
+* [Lamishkan Royal Histories](https://github.com/StevenGann/world/wiki/Lamishkan-Royal-Histories)
