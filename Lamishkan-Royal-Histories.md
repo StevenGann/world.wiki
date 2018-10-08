@@ -1,0 +1,25 @@
+The following are excerpts from the Lamishkan Royal Histories, stored in the royal archives.
+
+
+
+
+# Memoirs of Lamis Prekosh-son
+## Volume 1, Chapter 3
+
+I was only ten years old, barely old enough to begin learning my father's trade. He'd given me a hammer on my birthday. "Lamis," he told me, "you'll be a man soon, and starting today you'll learn to work like one." I was too small to work his forge, and I could barely lift the hammer. He'd set up an old tree stump near his anvil, and each day I'd stand next to him and swing my hammer. I had no iron or steel to strike, just the stump. It was hard work, but I knew I was growing stronger.
+
+I'll never forget the day he told me we were taking a rest to visit the market. We carried the fruit of his labor into the market and set up a stall and I learned to sell what we'd forged. It was that night he showed it to me. He kept it wrapped in red velvet, and it was the brightest metal I had ever seen. He told me it was forged from tanax and would never go dull. He explained the forging process to me, and ordered me to keep the secret to my dying breath.
+
+I don't remember how many days passed, but he carried that blade with him everywhere and forged more just like it. He gave the others to his friends, and they all wore the knives on their belts draped in red velvet, and hand cannons slung behind their backs. I asked him, but he wouldn't tell me what they were for, just that he was part of a club and would make everyone safer. He would often go out with his club in the morning, leaving the forge unlit and me home with mother, and he'd return near dusk. One day, he came home early with a sticky black stain across his chest. He was unhurt, and told us it was a Touson's blood. He told us they'd won their first victory, but he was worried there'd be a much bigger fight soon. 
+
+He was right.
+
+I'll never forget that cursed night. As the sky turned red, I heard someone run through the streets screaming like a madman. He wore the knife and cannon of father's club, and screamed that the Tousons were. Father rushed out to speak with the man, and came back to order my mother and I into hiding. He led us to the workshop and pulled a loose board from the wall, ushering us inside. He'd built a hidden room, just big enough for two people with eye holes in each wall. He locked us in and we waited in silence.
+
+As the sun set, my mother lit a candle and set it on the ground between us, casting just enough light to see each other. We listened as the men rushed through the streets, rallying to our defense. They said there were hundreds, then thousands. When the sun had finally set, there was what felt like a wave that blew across the town. Our candle went out, and from our peepholes we could see every light in town go dark at once. Then came the scream. The ear-piercing scream. It was so shrill and sharp that it felt like pins in my ears, but so deep that I could feel it in my chest and the walls shook. It felt like it continued for a lifetime and when it ended I couldn't even hear my mother crying.
+
+I watched from our hiding place as a swarm of Tousons engulfed the town. I saw men with knives and hand cannons fighting desperately and even injuring some, but they were greatly outnumbered and overpowered. The Tousons advanced unslowed, filling the streets with their multitude. They entered houses and dragged people out, grabbing them by the ankles and slinging them like toys, smashing them into the ground, into walls, against stones, whatever was nearby. The monsters did not stop when the people were dead. They took the corpses and rubbed them across the ground and against the walls. They tore the bodies into pieces, and then tore those into smaller pieces. The monsters weren't satisfied with just killing us. They wanted us and any remains destroyed beyond recognition.
+
+Mother and I must have hid there for hours watching the carnage before we were found. A single beast approached the wall I'd been watching from, pressing its featureless face against the wood. We held our breath and it started tapping its fingers against the wall. After a while, it stopped and walked off. We thought we were safe, but the delusion was shattered a moment later when the wall was suddenly pulled off its posts. Timber splintered and nails snapped as one monster pulled the structure apart. Another beast reached inside and grabbed my mother by the head, pulling her out into the street.
+
+I still see her every time I try to sleep, after all these years. Clear as day, powerless to help and too terrified to try. I see her held up by her shoulders by one beast, as others in the crowd of monsters each grab a limb and rip it, then rip the limbs apart, break the bones and smash the flesh. I see her ripped open, still alive and screaming. I see her eyes, staring but unseeing until her head is finally crushed, ending her suffering. I even still hear her words as she was pulled from our shelter. "Take the child" she screamed, "take the child instead" she pleaded to her tormentors.
