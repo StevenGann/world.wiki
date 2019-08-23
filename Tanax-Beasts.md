@@ -10,7 +10,13 @@ It is unclear if tanax beasts are capable of reproducing naturally, as it has ne
 
 ### Tanax Hounds
 
-Among the most common tanax beasts are the hounds. 
+Among the most common tanax beasts are the hounds. They are often found in different sizes and shapes, with their original forms ranging from mongrel dogs to wolves. Regardless of their origins, the hounds exhibit great unity and function as tight packs for hunting and defense and exhibit a level of coordination and tactics far surpassing that of natural wolves. While more aggressive towards humans than natural wolves, the hounds generally do not attack humans and prefer to hunt regular natural animals and livestock as prey. Like all tanax beasts, the hounds are significantly faster and stronger than their natural peers, but they are armed with sharp teeth of pure tanax metal which makes their bites far more dangerous.
+
+## Tanax Cats
+
+Tanax cats are enigmatic, and while they are probably as common as hounds their numbers are difficult to gauge. Tanax cats appear to derive from domesticated cats, but possess the ability to radically shift in size and mass from around 4kg to as much as 50kg, perhaps larger. More alarming than their ability to shift mass is their ability to shift appearance, often disguising themselves as ordinary domestic cats. It is unknown how the tanax metal effects these changes, but when disguised as such the tanax mostly withdraws to the cat's spine and legs, leaving the skin and claws reinforced with only the finest of tanax fibers. Without dissection, the only visible indicator that a cat is disguised is a thin ring of shiny tanax around the edges of the pupils. When not disguised, the tanax cats generally assume a larger, svelte form with black or grey fur. The irises of their eyes become completely metallic, as do their claws and teeth, each coated in a tough plating of shiny tanax metal.
+
+Unlike many other tanax beasts, cats are not notably aggressive towards humans unless threatened. Tracking of known disguised tanax cats has shown they live among humans in urban environments, masquerading as domestic cats for some time before leaving and vanishing into the wild. The few cats that have been caught and held for observation have demonstrated alarming levels of intelligence and problem solving, as well as the ability and preference to walk on their hind legs. This greater intelligence is perhaps the biggest reason that so few tanax cats have been caught for study, and why they are so effective at eluding observers.
 
 
 
