@@ -1,0 +1,11 @@
+# Origin
+
+With their dispatch in 1000 AT, Kwandishi ambassadors gave the other peoples of the world their first glimpse at Kwandishi tanax and the incredible utility of whispered tanax pieces. While the scientists and engineers among the Ergostich peoples had accomplished small wonders with the mysterious metal, their greatest machines paled in comparison to Kwandishi works.
+
+Centuries later, the Ergostich War was in full swing and the greater factions were feverishly investigating ways of integrating Kwandishi whispered tanax into their own technology, or recreating the whispering process for themselves. After the small land-locked state of Valera formally collapsed and its cities were pillaged by bordering enemies in 1922, its became a no man's land neither claimed nor occupied by any other faction.
+
+It is because of this that the Valera facility's origins are unknown. Buried in a bunker deep below Valera's capitol, it may have been established by Valera itself, or by a neighboring power looking to hide its strategic research center from enemies. To date, none of the Ergostich states have claimed responsibility.
+
+It was in the Valera facility that, in 1939, Ergostich scientists made a breakthrough with recreating Kwandishi tanax whispering. Rather than using their voices to guide the metal as the Kwandishi monks do, the scientists introduced a critical concentration of tanax particles into the cells of living animals. Given the correct conditions, the usually inert particles would begin to combine, shape and move within and between the cells, reinforcing their function. The animals experimented upon were faster, smarter, and stronger than before. In more intelligent animals such as dogs and primates, the tanax would seem to synergize with the creature's desires and plans. In fights the tanax would liquefy and pool on the creature's skin to protect it, and briefly form unbreakable wires of pure tanax within muscle tissues. From surviving records left behind in the facility, it is known that there were incidents where the scientists struggled to contain primate and ursine test subjects after they were enhanced, requiring that they be destroyed and new subjects selected to continue research. It is also known that the final test subject caused the destruction of the facility itself.
+
+[To be continued]
