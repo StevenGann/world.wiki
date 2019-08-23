@@ -1,3 +1,19 @@
+Tanax Beast is a general term for a living organism fused with tanax metal. These creatures possess radically different physiology and behavior, and are generally hostile to humans.
+
+# Physiology
+
+Tanax beasts generally retain the same shape and characteristics of the original organism, and each species appears to react to tanax in a different way, sometimes even branching into subspecies variants. The only universal qualities appear to be the presence of tanax particles in every cell plus at least some increases in strength, stamina, and intelligence.
+
+It is unclear if tanax beasts are capable of reproducing naturally, as it has never been directly observed. Their wild populations appear to replenish and grow, however. There is a great deal of speculation as to whether they reproduce or somehow infuse tanax into existing organisms.
+
+# Common Species
+
+### Tanax Hounds
+
+Among the most common tanax beasts are the hounds. 
+
+
+
 # Origin
 
 With their dispatch in 1000 AT, Kwandishi ambassadors gave the other peoples of the world their first glimpse at Kwandishi tanax and the incredible utility of whispered tanax pieces. While the scientists and engineers among the Ergostich peoples had accomplished small wonders with the mysterious metal, their greatest machines paled in comparison to Kwandishi works.
@@ -11,3 +27,5 @@ It was in the Valera facility that, in 1939, Ergostich scientists made a breakth
 In 1942, scientists at the Valera facility experimented with binding tanax particles in another primate. The few un-encrypted records do not clarify what kind of primate, but the figures given for height and weight, 2.01m and 88.4kg, have fueled speculation that it was a human test subject. A human test subject would help to explain the apparently unexpected results. On the day that the experiment was scheduled, the final test subject escaped containment and killed every human in the facility before tunneling itself to the surface. Precisely what happened in unknown as there were no living witnesses, but the evidence left behind astonished investigation crews who were dispatched to the scene of the disturbance. The final test subject apparently pushed its way through a a steel and concrete blast door as if it were made of putty and chalk. The humans were all beaten brutally and with tremendous force, many of them reduced to unrecognizable mounds of flesh and shattered bone. How the creature tunneled some 20m through stone and soil straight up to the surface is unclear, but the tunnel showed no scraping marks as would be seen from conventional digging. Instead, the stone appears to have been struck and crumbled away with tremendous blunt force.
 
 Perhaps more notable than the signs the creature left behind are the things it did not. The entire facility was found to be devoid of any tanax metal or alloys. Machines constructed of forged tanax were simply missing those parts. Surviving records suggest a number of tanax-infused animal test subjects were still contained within the facility before the final experiment, though there was no sign of them when the investigators arrived.
+
+It is believed that all tanax beasts in the world today originated from this incident.
