@@ -1,3 +1,4 @@
+
 Tanax Beast is a general term for a living organism fused with tanax metal. These creatures possess radically different physiology and behavior, and are generally hostile to humans.
 
 # Physiology
@@ -22,6 +23,20 @@ Unlike many other tanax beasts, cats are not notably aggressive towards humans u
 
 # Origin
 
+The origin of tanax beasts is complex and unclear. What is known for certain is that at least two specific events precipitated the rise of the creatures.
+
+## Pre-War
+
+By 700 AT, the first tanax alloys were being developed in Lamishka by alchemists who wrapped themselves in supernatural mystique and jealously guarded their discoveries. Most of these alchemists approached tanax as a source of magic, and attempted all manners of rituals and bizarre experiments. One alchemist, Oberon the Grey, pursued the goal of integrating tanax with living flesh. While the fruits of his labor were kept in shadow, reports to the king preserved by the Lamishkan Royal Archives indicate that Oberon was quite successful in integrating tanax into progressively larger creatures. The exact procedure he used is not documented in any surviving record, but the reports make reference to suspensions of Lamishkan iron alloy and quicksilver in human blood transfused into animals. From the reports we know that Oberon performed the process successfully on mice, frogs, bats, lizards, cats, and monkeys at least, before sending most of these specimens to the king where they vanished from all record. Oberon's reports were light on details and heavy on implications and dramatic flair. At some point, Oberon supposedly found a way of hybridizing or merging two different species of animal through the tanax infusion process.
+
+In his latest reports Oberon promised a beast of exceptional might and terror, an ideal war beast for the king, crafted from multiple animals and infused with tanax. Oberon speculated that the beast would be capable of flight and some manner of ranged attack, though it is not made clear if this would be by biological means or some sort of mechanical augmentation. If Oberon ever completed this project, no record of it survives because in the year 743 AT the king of Lamishka issued orders for all records and specimens to be destroyed, Oberon to be executed, his house and laboratory to be torched with their contents, and the estate's lands to be salted. The surviving reports appear to have only been spared by clerical error, filed in the wrong section of the Lamishkan Royal archives and overlooked during the purge.
+
+It is not known for certain if Oberon the Grey ever succeeded in creating his war beast, or precisely why the king issued issued such extreme orders. From journals and other personal memoirs it is clear that rumors were rampant at the time. Some courtiers believed that Oberon failed to produce tangible results and was exposed as a fraud. Others believed Oberon was as successful as he claimed and succeeded in creating his war beast, only for it to either escape into the countryside or be so horrible that the king had it destroyed along with Oberon to prevent another abomination being created.
+
+While there is no proof that any of Oberon the Grey's creations escaped or were released into the wild, the rise of tanax beasts in Lamishka corresponds exactly with the time period when Oberon was performing his experiments.
+
+## Post-War
+
 With their dispatch in 1000 AT, Kwandishi ambassadors gave the other peoples of the world their first glimpse at Kwandishi tanax and the incredible utility of whispered tanax pieces. While the scientists and engineers among the Ergostich peoples had accomplished small wonders with the mysterious metal, their greatest machines paled in comparison to Kwandishi works.
 
 Centuries later, the Ergostich War was in full swing and the greater factions were feverishly investigating ways of integrating Kwandishi whispered tanax into their own technology, or recreating the whispering process for themselves. After the small land-locked state of Valera formally collapsed and its cities were pillaged by bordering enemies in 1922, its became a no man's land neither claimed nor occupied by any other faction.
@@ -33,5 +48,3 @@ It was in the Valera facility that, in 1939, Ergostich scientists made a breakth
 In 1942, scientists at the Valera facility experimented with binding tanax particles in another primate. The few un-encrypted records do not clarify what kind of primate, but the figures given for height and weight, 2.01m and 88.4kg, have fueled speculation that it was a human test subject. A human test subject would help to explain the apparently unexpected results. On the day that the experiment was scheduled, the final test subject escaped containment and killed every human in the facility before tunneling itself to the surface. Precisely what happened in unknown as there were no living witnesses, but the evidence left behind astonished investigation crews who were dispatched to the scene of the disturbance. The final test subject apparently pushed its way through a a steel and concrete blast door as if it were made of putty and chalk. The humans were all beaten brutally and with tremendous force, many of them reduced to unrecognizable mounds of flesh and shattered bone. How the creature tunneled some 20m through stone and soil straight up to the surface is unclear, but the tunnel showed no scraping marks as would be seen from conventional digging. Instead, the stone appears to have been struck and crumbled away with tremendous blunt force.
 
 Perhaps more notable than the signs the creature left behind are the things it did not. The entire facility was found to be devoid of any tanax metal or alloys. Machines constructed of forged tanax were simply missing those parts. Surviving records suggest a number of tanax-infused animal test subjects were still contained within the facility before the final experiment, though there was no sign of them when the investigators arrived.
-
-It is believed that all tanax beasts in the world today originated from this incident.
