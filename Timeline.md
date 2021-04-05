@@ -11,10 +11,12 @@ Date&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239;&#8239
 568 AT | Lamis is born
 578 AT | The Bloody Judgement
 644 AT | Lamis dies, Takil Lamis-son formally founds Lamishka
+680 AT | Lamishkan sailors arrive in Ergostich
 697 AT | Takil Lamis-son and the Knights of Tou-bane depart on their Great Expedition
 699 AT | Gerth Takil-son dethroned and executed, usurped by Mishos Tekil-son
 ~700 AT | Toulessness becomes sole religion of unified Kwandishi tribes
-~800 AT | All Kwandishi history prior to 700 AT eliminated 
+~800 AT | All Kwandishi history prior to 700 AT eliminated
+845 AT | Ergostich Toufaith Reformation established
 899 AT | The Lamishka Worker's Revolt, formation of the Lamishka CLU
 ~900 AT | Kwandishi age-caste system formalized
 1000 AT | Kwandishi government established, ambassadors dispatched to every major nation state
